@@ -1014,6 +1014,12 @@ border-color: #666b71 !important;
     color: #aeb4bf;
 }
 
+/* Intestazioni delle sezioni statistiche */
+.report-window .stat-tabella tr.stat-sezione td:nth-child(2) {
+    color: #f3f4f6;
+    font-weight: 700;
+}
+
 /* Sfondo alternato delle righe */
 .report-window .stat-tabella tbody tr:nth-child(odd) td {
     background-color: #303846 !important;
