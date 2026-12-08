@@ -939,8 +939,9 @@ border-color: #666b71 !important;
 .report-window .stat-periodi {
     position: relative;
     display: flex;
-    width: min(100%, 390px);
-    margin: 24px auto 28px;
+    flex: 0 0 390px;
+    width: 390px;
+    margin: 24px 0 28px;
     padding: 4px;
     border: 1px solid rgba(255, 255, 255, 0.06);
     border-radius: 16px;
