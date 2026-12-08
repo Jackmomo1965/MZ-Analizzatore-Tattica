@@ -351,7 +351,7 @@ border-color: #666b71 !important;
 /* Sfondo e impostazioni generali della finestra Report */
 .report-window {
     margin: 0;
-    padding: 16px 32px 32px;
+    padding: 32px;
 
     background:
         radial-gradient(
