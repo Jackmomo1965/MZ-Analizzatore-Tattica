@@ -677,6 +677,64 @@ border-color: #666b71 !important;
     margin: 10px auto 0;
 }
 
+/* =========================================
+   SCHIERAMENTI INIZIALI
+   CAMPO SVG
+   ========================================= */
+
+/* SVG che contiene il campo e i giocatori */
+.initial-formation-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Fondo verde del campo */
+.initial-formation-pitch {
+    fill: #278b27;
+}
+
+/* Strisce orizzontali alternate */
+.initial-formation-stripes {
+    fill: #ffffff;
+    opacity: 0.18;
+}
+
+/* Linee del campo:
+   perimetro, metà campo, cerchio centrale,
+   aree di rigore e aree piccole */
+.initial-formation-lines {
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 7;
+}
+
+/* Punto centrale del campo */
+.initial-formation-center-dot {
+    fill: #ffffff;
+}
+
+/* Colore dei giocatori della squadra di casa */
+.initial-formation-player-home {
+    fill: #ef5350;
+}
+
+/* Colore dei giocatori della squadra in trasferta */
+.initial-formation-player-away {
+    fill: #42a5f5;
+}
+
+/* Numero di maglia all'interno del cerchio:
+   colore bianco, dimensione 24px,
+   grassetto e centratura */
+.initial-formation-player-number {
+    fill: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
 /* =========================
    MATCH TIMELINE
    ========================= */
