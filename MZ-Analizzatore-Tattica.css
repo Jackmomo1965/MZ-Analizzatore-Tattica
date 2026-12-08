@@ -1248,7 +1248,11 @@ border-color: #666b71 !important;
     border: 1px solid #888;
     box-sizing: border-box;
 }
-
+.report .clona-campo-sezione h3 {
+    width: 340px;
+    max-width: 100%;
+    text-align: center;
+}
 .report #clona-campo .initial-formation-svg {
     display: block;
     width: 100%;
