@@ -1373,3 +1373,12 @@ border-color: #666b71 !important;
 .report #clona-campo .initial-formation-svg {
     background-color: #278b27;
 }
+/* Pulsanti Clona e Reset */
+.report .clona-pulsanti {
+    display: flex;
+    gap: 12px;
+}
+
+.report .clona-pulsanti button {
+    flex: 1;
+}
