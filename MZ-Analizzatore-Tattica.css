@@ -1275,6 +1275,51 @@ border-color: #666b71 !important;
 .report .clona-importazione h3 {
     text-align: center;
 }
+/* Selezione delle tattiche da sostituire */
+.report .clona-alternative {
+    margin-top: 24px;
+    padding: 18px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 16px;
+    background: #171a20;
+}
+
+.report .clona-alternative-descrizione {
+    margin: 0 0 16px;
+    color: #aeb4bf;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.report .clona-alternative-opzioni {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.report .clona-alternative-opzioni label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 10px;
+    background: #292d35;
+    color: #d1d5db;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.report .clona-alternative-opzioni input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #42a5f5;
+    cursor: pointer;
+}
 .report .clona-importazione #clona-esegui {
     display: block;
     width: 100%;
