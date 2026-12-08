@@ -677,12 +677,12 @@ border-color: #666b71 !important;
     margin: 10px auto 0;
 }
 
+
 /* =========================================
    SCHIERAMENTI INIZIALI
    CAMPO SVG
    ========================================= */
 
-/* SVG che contiene il campo e i giocatori */
 .initial-formation-svg {
     display: block;
     width: 100%;
@@ -690,50 +690,48 @@ border-color: #666b71 !important;
 }
 
 /* Fondo verde del campo */
-.initial-formation-pitch {
-    fill: #278b27;
+.initial-formation-svg rect.initial-formation-pitch {
+    fill: #278b27 !important;
 }
 
-/* Strisce orizzontali alternate */
-.initial-formation-stripes {
-    fill: #ffffff;
+/* Strisce alternate */
+.initial-formation-svg .initial-formation-stripes {
+    fill: #ffffff !important;
     opacity: 0.18;
 }
 
-/* Linee del campo:
-   perimetro, metà campo, cerchio centrale,
-   aree di rigore e aree piccole */
-.initial-formation-lines {
-    fill: none;
-    stroke: #ffffff;
+/* Linee del campo */
+.initial-formation-svg .initial-formation-lines {
+    fill: none !important;
+    stroke: #ffffff !important;
     stroke-width: 7;
 }
 
-/* Punto centrale del campo */
-.initial-formation-center-dot {
-    fill: #ffffff;
+/* Punto centrale */
+.initial-formation-svg .initial-formation-center-dot {
+    fill: #ffffff !important;
 }
 
-/* Colore dei giocatori della squadra di casa */
-.initial-formation-player-home {
-    fill: #ef5350;
+/* Giocatori di casa */
+.initial-formation-svg circle.initial-formation-player-home {
+    fill: #ef5350 !important;
 }
 
-/* Colore dei giocatori della squadra in trasferta */
-.initial-formation-player-away {
-    fill: #42a5f5;
+/* Giocatori in trasferta */
+.initial-formation-svg circle.initial-formation-player-away {
+    fill: #42a5f5 !important;
 }
 
-/* Numero di maglia all'interno del cerchio:
-   colore bianco, dimensione 24px,
-   grassetto e centratura */
-.initial-formation-player-number {
-    fill: #ffffff;
+/* Numeri di maglia */
+.initial-formation-svg .initial-formation-player-number {
+    fill: #ffffff !important;
     font-size: 24px;
     font-weight: bold;
     text-anchor: middle;
     dominant-baseline: central;
 }
+
+
 
 /* =========================
    MATCH TIMELINE
