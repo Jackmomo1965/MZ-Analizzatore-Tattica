@@ -1241,7 +1241,7 @@ border-color: #666b71 !important;
 
 /* Campo verticale */
 .report #clona-campo {
-    width: 340px;
+    width: 380px;
     max-width: 100%;
     aspect-ratio: 3 / 4;
     margin: 10px 0 0;
