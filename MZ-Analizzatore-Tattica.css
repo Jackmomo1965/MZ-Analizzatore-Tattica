@@ -1216,3 +1216,84 @@ border-color: #666b71 !important;
 .report-window .stat-giocatori-tabella tbody tr:last-child td {
     border-bottom: 0;
 }
+
+/* =========================================
+   CLONA TATTICA - DISPOSIZIONE A DUE COLONNE
+   ========================================= */
+
+.report .clona-layout {
+    display: grid;
+    grid-template-columns: 380px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+/* Colonna sinistra: selettore e campo */
+.report .clona-colonna-sinistra {
+    min-width: 0;
+}
+
+.report .clona-colonna-sinistra .clona-selettore {
+    display: flex;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Campo verticale */
+.report #clona-campo {
+    width: 340px;
+    max-width: 100%;
+    aspect-ratio: 3 / 4;
+    margin: 10px 0 0;
+    border: 1px solid #888;
+    box-sizing: border-box;
+}
+
+.report #clona-campo .initial-formation-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Colonna destra: importazione */
+.report .clona-colonna-destra {
+    min-width: 0;
+    padding-top: 55px;
+}
+
+.report .clona-importazione textarea {
+    display: block;
+    width: 100%;
+    min-height: 360px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.report .clona-importazione #clona-esegui {
+    display: block;
+    width: 100%;
+    margin-top: 16px;
+}
+
+/* Disposizione verticale su schermi stretti */
+@media (max-width: 760px) {
+
+    .report .clona-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .report .clona-colonna-sinistra {
+        width: 100%;
+    }
+
+    .report .clona-colonna-destra {
+        padding-top: 0;
+    }
+
+    .report #clona-campo {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
