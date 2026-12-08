@@ -1322,3 +1322,90 @@ border-color: #666b71 !important;
 .report .clona-pulsanti button {
     flex: 1;
 }
+
+/* ==============================
+   MODALE MAPPA POSIZIONE PALLA
+   ============================== */
+
+.report-window .mappa-palla-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.78);
+}
+
+.report-window .mappa-palla-finestra {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: min(900px, 95%);
+    min-height: 600px;
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    background: #171a20;
+}
+
+.report-window .mappa-palla-intestazione {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.report-window .mappa-palla-intestazione h2 {
+    margin: 0;
+}
+
+.report-window #chiudi-mappa-palla {
+    border: 0;
+    background: transparent;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.report-window .mappa-periodi {
+    position: relative;
+    display: flex;
+    width: min(100%, 390px);
+    margin: 0 auto 24px;
+    padding: 4px;
+    border-radius: 16px;
+    background: #171a20;
+}
+
+.report-window .mappa-periodo {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    padding: 10px 8px;
+    border: 0;
+    background: transparent;
+    color: #7f8999;
+    cursor: pointer;
+}
+
+.report-window .mappa-periodo.attivo {
+    color: #ffffff;
+}
+
+.report-window .mappa-periodo-indicatore {
+    position: absolute;
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+    width: calc((100% - 8px) / 3);
+    border-radius: 12px;
+    background: #303744;
+    transform: translateX(calc(var(--mappa-periodo-index) * 100%));
+}
+
+.report-window #mappa-palla-campo {
+    flex: 1;
+    min-height: 400px;
+}
