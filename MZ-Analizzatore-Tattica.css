@@ -985,19 +985,7 @@ border-color: #666b71 !important;
 .report-window .stat-periodo.attivo {
     color: #f3f4f6;
 }
-/* Allineamento selettore periodo e pulsante mappa */
-.report-window .stat-periodi-riga {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    width: 100%;
-}
 
-.report-window .stat-periodi-riga #mostra-mappa-palla {
-    flex-shrink: 0;
-    white-space: nowrap;
-}
 /* =========================================
    TABELLA - STATISTICHE SQUADRA
    ========================================= */
