@@ -1268,7 +1268,7 @@ border-color: #666b71 !important;
 .report .clona-importazione textarea {
     display: block;
     width: 100%;
-    min-height: 360px;
+    min-height: 240px;
     box-sizing: border-box;
     resize: vertical;
 }
