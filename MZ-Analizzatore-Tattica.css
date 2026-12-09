@@ -1459,3 +1459,6 @@ border-color: #666b71 !important;
     text-align: center;
 }
 
+.report-window #mappa-squadra-ospite {
+    transform: none;
+}
