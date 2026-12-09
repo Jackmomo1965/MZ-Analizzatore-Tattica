@@ -1409,8 +1409,29 @@ border-color: #666b71 !important;
 }
 
 .report-window #mappa-palla-campo {
-    flex: 0 0 auto;
-    width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
     aspect-ratio: 4 / 3;
     min-height: 0;
+}
+
+.report-window .mappa-palla-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 12px;
+}
+
+.report-window .mappa-nome-squadra {
+    flex: 0 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    color: #ffffff;
+    font-size: 13px;
+    text-align: center;
 }
