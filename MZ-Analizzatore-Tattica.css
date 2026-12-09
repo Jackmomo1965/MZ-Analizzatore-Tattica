@@ -1373,6 +1373,10 @@ border-color: #666b71 !important;
 }
 
 .report-window #chiudi-mappa-palla {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
     border: 0;
     background: transparent;
     color: #ffffff;
