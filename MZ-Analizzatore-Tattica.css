@@ -1323,6 +1323,7 @@ border-color: #666b71 !important;
     flex: 1;
 }
 
+
 /* ==============================
    MODALE MAPPA POSIZIONE PALLA
    ============================== */
@@ -1334,7 +1335,8 @@ border-color: #666b71 !important;
     z-index: 10000;
     align-items: center;
     justify-content: center;
-    padding: 24px;
+    padding: 5cm;
+    box-sizing: border-box;
     background: rgba(0, 0, 0, 0.78);
 }
 
@@ -1342,18 +1344,20 @@ border-color: #666b71 !important;
     position: relative;
     display: flex;
     flex-direction: column;
-    width: min(calc(100vw - 10cm), calc((100vh - 10cm) * 4 / 3));
-    aspect-ratio: 4 / 3;
-    max-height: none;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
     min-height: 0;
     box-sizing: border-box;
     padding: 24px;
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 16px;
     background: #171a20;
-    overflow-y: auto;
+    overflow: hidden;
 }
+
 .report-window .mappa-palla-intestazione {
+    flex: 0 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1374,6 +1378,7 @@ border-color: #666b71 !important;
 
 .report-window .mappa-periodi {
     position: relative;
+    flex: 0 0 auto;
     display: flex;
     width: min(100%, 390px);
     margin: 0 auto 24px;
@@ -1408,20 +1413,30 @@ border-color: #666b71 !important;
     transform: translateX(calc(var(--mappa-periodo-index) * 100%));
 }
 
-.report-window #mappa-palla-campo {
-    flex: 1 1 auto;
-    min-width: 0;
-    width: auto;
-    aspect-ratio: 4 / 3;
-    min-height: 0;
-}
-
 .report-window .mappa-palla-layout {
+    flex: 1 1 0;
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
+    min-height: 0;
     gap: 12px;
+}
+
+.report-window #mappa-palla-campo {
+    flex: 0 1 auto;
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    min-width: 0;
+    min-height: 0;
+}
+
+.report-window #mappa-palla-campo svg {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .report-window .mappa-nome-squadra {
@@ -1435,3 +1450,4 @@ border-color: #666b71 !important;
     font-size: 13px;
     text-align: center;
 }
+
