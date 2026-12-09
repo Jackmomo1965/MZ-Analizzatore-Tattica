@@ -1406,6 +1406,11 @@ border-color: #666b71 !important;
 }
 
 .report-window #mappa-palla-campo {
-    flex: 1;
-    min-height: 400px;
+    width: min(100%, 700px);
+    aspect-ratio: 105 / 68;
+    margin: 0 auto;
+    box-sizing: border-box;
+
+    background: #278b27;
+    border: 2px solid #ffffff;
 }
