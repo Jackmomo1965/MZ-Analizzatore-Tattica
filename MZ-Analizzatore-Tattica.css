@@ -1360,7 +1360,7 @@ border-color: #666b71 !important;
     flex: 0 0 auto;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     margin-bottom: 20px;
 }
 
