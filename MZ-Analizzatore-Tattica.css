@@ -1448,14 +1448,14 @@ border-color: #666b71 !important;
 }
 
 .report-window .mappa-nome-squadra {
-    flex: 0 0 24px;
+    flex: 0 0 36px;
     display: flex;
     align-items: center;
     justify-content: center;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     color: #ffffff;
-    font-size: 18px;
+    font-size: 22px;
     text-align: center;
 }
 
