@@ -1342,8 +1342,9 @@ border-color: #666b71 !important;
     position: relative;
     display: flex;
     flex-direction: column;
-    width: min(900px, calc(75vw));
-    max-height: calc(100vh - 32px);
+    width: min(calc(100vw - 10cm), calc((100vh - 10cm) * 4 / 3));
+    aspect-ratio: 4 / 3;
+    max-height: none;
     min-height: 0;
     box-sizing: border-box;
     padding: 24px;
@@ -1352,7 +1353,6 @@ border-color: #666b71 !important;
     background: #171a20;
     overflow-y: auto;
 }
-
 .report-window .mappa-palla-intestazione {
     display: flex;
     align-items: center;
