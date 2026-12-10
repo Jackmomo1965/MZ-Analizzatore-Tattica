@@ -1010,7 +1010,7 @@ border-color: #666b71 !important;
     width: 100%;
     overflow-x: auto;
     margin: 0 auto;
-    border: 2px solid #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 16px;
     background: rgba(20, 26, 35, 0.72);
 }
@@ -1367,7 +1367,7 @@ border-color: #666b71 !important;
     box-sizing: border-box;
     padding: var(--padding-modale);
 
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 2px solid #ffffff;
     border-radius: 16px;
     background: #171a20;
     overflow: hidden;
