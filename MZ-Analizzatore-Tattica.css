@@ -1329,7 +1329,7 @@ border-color: #666b71 !important;
    ============================== */
 
 .report-window {
-    --modale-larghezza: calc(100vw - 4cm);
+    --modale-larghezza: calc(100vw - 10cm);
     --modale-altezza: calc(100vh - 2cm);
 
     --campo-larghezza: 20cm;
