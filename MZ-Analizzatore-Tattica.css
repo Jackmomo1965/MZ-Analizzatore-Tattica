@@ -1323,24 +1323,34 @@ border-color: #666b71 !important;
     flex: 1;
 }
 
-/* ==============================
-   CONFIGURAZIONE MAPPA POSIZIONE PALLA
-   Modificare questi valori
-   ============================== */
+/* ==========================================
+   MAPPA POSIZIONE PALLA
+   CONFIGURAZIONE DEL LAYOUT
+   Modificare esclusivamente questi valori
+   ========================================== */
 
 .report-window {
-    --modale-larghezza: calc(100vw - 8cm);
-    --modale-altezza: calc(100vh - 2cm);
+    /* Dimensioni finestra */
+    --modale-larghezza: 75vw;
+    --modale-altezza: 90vh;
 
+    /* Dimensioni campo: rapporto 4:3 */
     --campo-larghezza: 20cm;
+
+    /* Nomi delle squadre */
     --nomi-larghezza: 36px;
-    --spazio-laterale: 12px;
+    --nomi-dimensione-testo: 22px;
+
+    /* Spaziature */
     --padding-modale: 24px;
+    --spazio-laterale: 12px;
+    --spazio-intestazione: 20px;
+    --spazio-selettore: 24px;
 }
 
-/* ==============================
-   MODALE
-   ============================== */
+/* ==========================================
+   FINESTRA MODALE
+   ========================================== */
 
 .report-window .mappa-palla-finestra {
     display: none;
@@ -1352,6 +1362,7 @@ border-color: #666b71 !important;
 
     width: var(--modale-larghezza);
     height: var(--modale-altezza);
+
     flex-direction: column;
     box-sizing: border-box;
     padding: var(--padding-modale);
@@ -1362,9 +1373,9 @@ border-color: #666b71 !important;
     overflow: hidden;
 }
 
-/* ==============================
+/* ==========================================
    INTESTAZIONE
-   ============================== */
+   ========================================== */
 
 .report-window .mappa-palla-intestazione {
     position: relative;
@@ -1372,7 +1383,7 @@ border-color: #666b71 !important;
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    margin-bottom: 20px;
+    margin-bottom: var(--spazio-intestazione);
 }
 
 .report-window .mappa-palla-intestazione h2 {
@@ -1394,16 +1405,16 @@ border-color: #666b71 !important;
     cursor: pointer;
 }
 
-/* ==============================
+/* ==========================================
    SELETTORE PERIODI
-   ============================== */
+   ========================================== */
 
 .report-window .mappa-periodi {
     position: relative;
     flex: 0 0 auto;
     display: flex;
     width: min(100%, 390px);
-    margin: 0 auto 24px;
+    margin: 0 auto var(--spazio-selettore);
     padding: 4px;
     border-radius: 16px;
     background: #171a20;
@@ -1435,9 +1446,9 @@ border-color: #666b71 !important;
     transform: translateX(calc(var(--mappa-periodo-index) * 100%));
 }
 
-/* ==============================
-   AREA CAMPO
-   ============================== */
+/* ==========================================
+   AREA DI VISUALIZZAZIONE
+   ========================================== */
 
 .report-window .mappa-palla-layout {
     flex: 1 1 0;
@@ -1449,6 +1460,10 @@ border-color: #666b71 !important;
     min-height: 0;
     gap: var(--spazio-laterale);
 }
+
+/* ==========================================
+   CAMPO DA GIOCO
+   ========================================== */
 
 .report-window #mappa-palla-campo {
     flex: 0 0 var(--campo-larghezza);
@@ -1465,9 +1480,9 @@ border-color: #666b71 !important;
     height: 100%;
 }
 
-/* ==============================
-   NOMI SQUADRE
-   ============================== */
+/* ==========================================
+   NOMI DELLE SQUADRE
+   ========================================== */
 
 .report-window .mappa-nome-squadra {
     flex: 0 0 var(--nomi-larghezza);
@@ -1477,7 +1492,7 @@ border-color: #666b71 !important;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     color: #ffffff;
-    font-size: 22px;
+    font-size: var(--nomi-dimensione-testo);
     text-align: center;
 }
 
