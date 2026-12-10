@@ -1359,7 +1359,7 @@ border-color: #666b71 !important;
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 10000;
-
+ 
     width: var(--modale-larghezza);
     height: var(--modale-altezza);
 
