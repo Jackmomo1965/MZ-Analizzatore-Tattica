@@ -1335,7 +1335,7 @@ border-color: #666b71 !important;
     z-index: 10000;
     align-items: center;
     justify-content: center;
-    padding: 2cm 8cm;
+    padding: 2cm 12cm;
     box-sizing: border-box;
     background: rgba(0, 0, 0, 0.78);
 }
