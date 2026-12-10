@@ -1428,8 +1428,8 @@ border-color: #666b71 !important;
 .report-window #mappa-palla-campo {
     flex: 0 0 var(--mappa-campo-larghezza);
     width: var(--mappa-campo-larghezza);
-    height: auto;
-    aspect-ratio: 4 / 3;
+    height: calc(var(--mappa-campo-larghezza) * 0.75);
+    aspect-ratio: auto;
     min-width: 0;
     min-height: 0;
 }
