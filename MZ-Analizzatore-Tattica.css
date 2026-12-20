@@ -1499,3 +1499,27 @@ border-color: #666b71 !important;
 .report-window #mappa-squadra-ospite {
     transform: none;
 }
+
+/* ==============================
+   PAGINA GUARDA PARTITA
+   ============================== */
+
+.guarda-partita-placeholder {
+    width: 100%;
+    min-height: 620px;
+    margin-top: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px dashed #64748b;
+    border-radius: 12px;
+
+    background: rgba(15, 23, 42, 0.35);
+    color: #94a3b8;
+
+    font-size: 16px;
+    font-weight: 600;
+}
