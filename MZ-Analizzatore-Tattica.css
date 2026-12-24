@@ -1912,6 +1912,10 @@ border-color: #666b71 !important;
     .init-dialog-backdrop[data-team="away"] .init-dialog {
       right: max(16px, calc((100vw - 1180px) / 2));
     }
+    .init-dialog-backdrop:not([data-team]) .init-dialog {
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
     .init-dialog h2 { margin: 0 0 16px; font-size: 17px; }
     .init-dialog label { display: block; margin: 12px 0 6px; color: #c5d0dc; font-size: 12px; }
     .init-dialog input, .init-dialog textarea {
