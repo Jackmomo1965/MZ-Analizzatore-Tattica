@@ -1541,7 +1541,7 @@ border-color: #666b71 !important;
       .page { height: calc(100dvh - 44px); }
     }
 
-    .scoreboard {
+    .guarda-partita-scoreboard {
       height: 42px;
       min-height: 42px;
       display: grid;
@@ -2246,7 +2246,7 @@ border-color: #666b71 !important;
     @media (max-height: 700px) {
       body { padding: 12px; }
       .page { height: calc(100vh - 24px); }
-      .scoreboard { height: 42px; min-height: 42px; padding: 5px 14px; margin-bottom: 7px; }
+      .guarda-partita-scoreboard { height: 42px; min-height: 42px; padding: 5px 14px; margin-bottom: 7px; }
       .bottom-grid { margin-top: 6px; }
       .formation-panel, .playback-panel { min-height: 78px; }
       .playback-panel { padding: 3px 10px 2px; }
@@ -2261,7 +2261,7 @@ border-color: #666b71 !important;
 
     @media (max-width: 720px) {
       body { padding: 10px; }
-      .scoreboard { gap: 8px; padding: 6px 10px; }
+      .guarda-partita-scoreboard { gap: 8px; padding: 6px 10px; }
       .team-name { font-size: 13px; }
       .score-center { gap: 8px; }
       .score { font-size: 23px; }
