@@ -1590,7 +1590,7 @@ border-color: #666b71 !important;
     .match-grid {
       min-height: 0;
       display: grid;
-      grid-template-columns: 230px minmax(0, 1fr) 230px;
+      grid-template-columns: 280px minmax(0, 1fr) 280px;
       gap: 12px;
       align-items: stretch;
     }
