@@ -1649,7 +1649,7 @@ border-color: #666b71 !important;
       column-gap: 0;
       padding: 0 5px;
       border-top: 1px solid rgba(255,255,255,.045);
-      font: 11px/10 monospace;
+      font: 11px/10px monospace;
       white-space: nowrap;
       overflow: hidden;
     }
