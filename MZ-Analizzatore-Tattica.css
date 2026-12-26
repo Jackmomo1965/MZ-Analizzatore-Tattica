@@ -1644,7 +1644,7 @@ border-color: #666b71 !important;
     .player-row {
       min-height: 0;
       display: grid;
-      grid-template-columns: 3ch 1ch 20ch 1ch 7ch 3ch 2ch 1ch 12px;
+      grid-template-columns: 3ch 1ch 17ch 1ch 7ch 1ch 2ch 1ch 12px;
       align-items: center;
       column-gap: 0;
       padding: 0 5px;
