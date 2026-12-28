@@ -2182,11 +2182,11 @@ border-color: #666b71 !important;
     }
 
     .minute-tick {
-      position: absolute;
-      top: -4px;
-      height: 7px;
-      border-left: 1px solid #8795a7;
-    }
+  position: absolute;
+  top: -4px;
+  height: 7px;
+  border-left: 2px solid #d5a928;
+}
 
     .minute-tick span {
      display: none;
