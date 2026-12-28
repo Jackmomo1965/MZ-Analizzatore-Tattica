@@ -2189,14 +2189,7 @@ border-color: #666b71 !important;
     }
 
     .minute-tick span {
-      position: absolute;
-      top: 8px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: var(--muted);
-      font-size: 9px;
-      line-height: 10px;
-      white-space: nowrap;
+     display: none;
     }
 
     .event-row {
