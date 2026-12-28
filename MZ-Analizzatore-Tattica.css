@@ -2224,7 +2224,7 @@ border-color: #666b71 !important;
 }
 
 .event-stem.above {
-  top: 0;
+  top: -13px;
   height: 13px;
 }
 
