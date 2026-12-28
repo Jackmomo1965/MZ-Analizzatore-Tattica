@@ -2224,12 +2224,12 @@ border-color: #666b71 !important;
 }
 
 .event-stem.above {
-  top: -13px;
+  top: -31px;
   height: 13px;
 }
 
 .event-symbol.above {
-  top: -31px;
+  top: -49px;
 }
     .event-symbol:focus-visible {
       outline: 2px solid #f5d547;
