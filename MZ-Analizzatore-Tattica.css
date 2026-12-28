@@ -2200,8 +2200,8 @@ border-color: #666b71 !important;
 
     .event-stem {
       position: absolute;
-      top: -18px;
-      height: 18px;
+      top: -13px;
+      height: 13px;
       border-left: 1px solid #8795a7;
       pointer-events: none;
     }
@@ -2224,11 +2224,12 @@ border-color: #666b71 !important;
     }
 
     .event-stem.above {
-      top: -36px;
+      top: -13px;
+      height: 13px;
     }
 
-    .event-symbol.above {
-      top: -36px;
+   .event-symbol.above {
+     top: -31px;
     }
 
     .event-symbol:focus-visible {
