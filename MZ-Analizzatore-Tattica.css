@@ -2230,6 +2230,14 @@ border-color: #666b71 !important;
       cursor: pointer;
     }
 
+    .event-stem.above {
+      top: -36px;
+    }
+
+    .event-symbol.above {
+      top: -36px;
+    }
+
     .event-symbol:focus-visible {
       outline: 2px solid #f5d547;
       outline-offset: 2px;
