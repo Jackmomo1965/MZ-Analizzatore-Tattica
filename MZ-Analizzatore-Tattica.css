@@ -1654,6 +1654,10 @@ border-color: #666b71 !important;
       overflow: hidden;
     }
 
+.player-row.non-titolare {
+    color: #888888;
+}
+
     .player-number {
       color: #aebdd0;
       text-align: left;
