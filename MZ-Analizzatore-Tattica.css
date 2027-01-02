@@ -2139,6 +2139,11 @@ border-color: #666b71 !important;
       outline: none;
     }
 
+.timeline:disabled,
+.timeline[aria-disabled="true"] {
+    cursor: not-allowed;
+}
+
     .timeline-track {
       position: relative;
       width: 100%;
