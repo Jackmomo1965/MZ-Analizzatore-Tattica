@@ -2251,7 +2251,7 @@ border-color: #666b71 !important;
     }
 
     .event-symbol.disabled {
-      pointer-events: none;
+      pointer-events: auto;
       cursor: not-allowed;
       opacity: .35;
     }
