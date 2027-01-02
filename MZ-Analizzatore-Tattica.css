@@ -2252,7 +2252,7 @@ border-color: #666b71 !important;
 
     .event-symbol.disabled {
       pointer-events: none;
-      cursor: default;
+      cursor: not-allowed;
       opacity: .35;
     }
 
