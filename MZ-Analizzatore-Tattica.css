@@ -1634,6 +1634,10 @@ border-color: #666b71 !important;
       cursor: pointer;
     }
 
+.player-visibility-actions button:disabled {
+    cursor: not-allowed;
+}
+
     #home-players,
     #away-players {
       height: calc(100% - 30px);
